@@ -1,0 +1,6 @@
+{
+  "name": "Athlete.AI Performance Lab",
+  "description": "An AI-powered Athlete Performance Analysis Dashboard enabling coaches to manage fitness test records, perform Gemini assessments, view dynamic team rankings, and export athlete reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
